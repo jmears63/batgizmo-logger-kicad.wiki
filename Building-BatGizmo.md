@@ -1,6 +1,8 @@
 This page is intended to show how you can build your own BatGizmo Ultrasound Logger / Ultrasound USB microphone.
 
-The building process consists of several steps which I will try to explain below:
+The build is for experienced builders, it is not recommended as your first soldering  electronics project. 
+
+**The building process consists of several steps which I will try to explain below:**
 
 1. Ordering parts
 1. Ordering PCBs & stencil & solder paste
