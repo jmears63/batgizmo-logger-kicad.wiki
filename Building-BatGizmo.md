@@ -61,9 +61,27 @@ The stencil frame holds the PCB in-place and allows you to fix the stencil above
 
 ![Stencil frame aligned](https://github.com/user-attachments/assets/4028b39f-211b-40e4-aff3-c7d68e7b4c07)
 
-5. Placing PCB into stencil frame and applying solder paste
+## 5. Placing PCB into stencil frame and applying solder paste
 
 I use leaded solder paste (solder paste no clean 63SN/37PB, Digikey SMD291AXT4 - ND), because it is easier to handle (lower temperature) and easier to repair with a soldering iron. 
+
+You can achieve good results if you do not use too much solder paste and align the stencil very precisely. Here is a video of the process of solder paste application for a Pipistrelle bat detector by Phil Atkin. ![HERE](https://www.youtube.com/watch?v=7DYDI1n0Zgc) The detector is completely different, but the process is very much the same. (Never use the heating plate shown in the video, its dangerous. I will give a much better and safer suggestion below).
+
+6. Placing parts
+
+Before placing parts, there are two places on the PCB where you should check and correct the applied solder paste with a very fine needle. Use a stereo microscope or at least a magnifying glass to check and correct. 
+
+A **SD card holder** : scrap off excess solder paste between the pins of the SD card holder
+
+B **USB socket** : do the same here
+
+You do not need to care about excess solder paste along the pins of the STM32 processor. We will deal with that later after baking the PCB.
+
+ 
+
+
+
+Take your time and be patient. Do not
 
 
  
