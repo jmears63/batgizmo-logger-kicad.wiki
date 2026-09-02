@@ -12,7 +12,12 @@ The building process consists of several steps which I will try to explain below
 
 Finished !
  
+1. Ordering parts
+Most parts can be bought from Farnell, Mouser, Digikey or other electronics distributors. However, experience shows that often you have to use 2 or 3 suppliers because parts are unobtainable at a specific distributor. First thing you need is a complete BOM. Use the KiCad files for the latest BOM and search for the parts at the distributors. You can use this file for your purpose (but be aware that it is probably not complete or may not reflect the latest version of the KiCad files. HERE
 
+2. Ordering PCBs & stencil & solder paste
+
+  
 
 
 
