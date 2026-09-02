@@ -2,7 +2,7 @@ This page is intended to show how you can build your own BatGizmo Ultrasound Log
 
 The build is for experienced builders, it is not recommended as your first soldering  electronics project. 
 
-You can build BatGizmo by hand-soldering (and/or with a hot air gun) or you can use a PCB stencil, solder paste and a heating plate.
+You can build BatGizmo by hand-soldering (and/or with a hot air gun) or you can use a PCB stencil, solder paste and a heating plate. This page focusses on the second method using stencil, solder paste and heating plate.
 
 ## What do you need?
 * BatGizmo PCBs
