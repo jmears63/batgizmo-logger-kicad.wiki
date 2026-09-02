@@ -80,6 +80,25 @@ You do not need to care about excess solder paste along the pins of the STM32 pr
 
 Take your time and be patient while placing parts. Use a stereo microscope. 
 
+## 7. Baking PCB on a heating plate
+
+Professional PCB manufacturing uses welding ovens. We can do about the same with a heating plate like this:
+
+![Heating plate](https://github.com/user-attachments/assets/3c6555c9-cd22-4a24-b083-d3167d635d4e)
+
+I use the following sequence:
+
+* place the PCB on the cold heating plate
+* adjust a target temperature of 235 degrees Celsius
+* switch on the heating plate and watch it heat up
+* as soon as it reaches 235 degrees Celsius, wait 90 seconds
+* switch off the plate
+* VERY CAREFULLY take off the PCB from the heating plate without any vibrations (the solder is still liquid!) and place it on a heat-resistant surface and let it cool down
+
+ 
+
+
+
 
 
 
