@@ -14,7 +14,7 @@ Finished !
  
 ## 1. Ordering parts
 
-Most parts can be bought from Farnell, Mouser, Digikey or other electronics distributors. However, experience shows that often you have to use 2 or 3 suppliers because parts are unobtainable at a specific distributor. First thing you need is a complete BOM. Use the KiCad files for the latest BOM and search for the parts at the distributors. You can use this file for your purpose (but be aware that it is probably not complete or may not reflect the latest version of the KiCad files). HERE
+Most parts can be bought from Farnell, Mouser, Digikey or other electronics distributors. However, experience shows that often you have to use 2 or 3 suppliers because parts are unobtainable at a specific distributor. First thing you need is a complete BOM. Use the KiCad files for the latest BOM and search for the parts at the distributors. You can use this file for your purpose (but be aware that it is probably not complete or may not reflect the latest version of the KiCad files). [HERE is the BOM](https://github.com/jmears63/batgizmo-logger-kicad/blob/main/build_docs/BOM_batgizmo-logger_Frank_DD4WH_2026_05_20.csv)
 
 ## 2. Ordering PCBs & stencil & solder paste
 
