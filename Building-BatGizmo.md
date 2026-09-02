@@ -38,5 +38,10 @@ Important: if you would like to use a stencil and heating plate to solder (inste
 
 Take some time to really understand where the parts have to be placed on the PCB. Also take care to write down and document the printed part names, so you can still identify them once you take them from the original bag. Eg. the XC8101 had UFC3C written on it . . .
 
+I printed out the copper layer from KiCad and wrote down all the part names on it:
+
+<img width="3982" height="2773" alt="BatGizmo_ID_sheet_part_placement_20260529_205457" src="https://github.com/user-attachments/assets/1b53dfa6-466f-43b0-a6c4-692de62471ce" />
+
+
  
  
