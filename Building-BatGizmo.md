@@ -30,7 +30,7 @@ This file is then uploaded to the PCB maker company order page. Use these settin
 
 Important: if you would like to use a stencil and heating plate to solder (instead of hand soldering every part), add a stencil to your order:
 
-* **Non-framework ** Stencil --> this is the most important information ! 
+* **Non-framework** Stencil --> this is the most important information ! 
 * 190x290mm SMD-Stencil
 
   
