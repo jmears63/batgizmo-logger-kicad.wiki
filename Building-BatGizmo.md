@@ -40,7 +40,7 @@ Take some time to really understand where the parts have to be placed on the PCB
 
 I printed out the copper layer from KiCad and wrote down all the part names on it:
 
-[Part placement](https://github.com/user-attachments/assets/1b53dfa6-466f-43b0-a6c4-692de62471ce)
+![Part placement](https://github.com/user-attachments/assets/1b53dfa6-466f-43b0-a6c4-692de62471ce)
 
 
  
