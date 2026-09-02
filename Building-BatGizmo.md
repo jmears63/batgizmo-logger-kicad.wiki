@@ -18,7 +18,21 @@ Most parts can be bought from Farnell, Mouser, Digikey or other electronics dist
 
 ## 2. Ordering PCBs & stencil & solder paste
 
-First, you have to export the Gerber files from KiCad. If you like to order the PCBs from PCBWAY, they have a plugin for KiCad that automatically exports the necessary files into one zip-file. But other PCB makers also have plugins. This file is then uploaded to the PCB maker company order page. I used 
+First, you have to export the Gerber files from KiCad. If you like to order the PCBs from PCBWAY, they have a plugin for KiCad that automatically exports the necessary files into one zip-file. But other PCB makers also have plugins. 
+
+This file is then uploaded to the PCB maker company order page. Use these settings in the order form (most are already ticked):
+
+* 4 layers
+* thickness 1.6mm
+* HASL with lead 
+* tenting vias
+* Material FR-4
+
+Important: if you would like to use a stencil and heating plate to solder (instead of hand soldering every part), order a stencil:
+
+* **Non-framework **stencil --> this is the most important information ! 
+* 190x290mm SMD-Stencil
+
   
 
 
