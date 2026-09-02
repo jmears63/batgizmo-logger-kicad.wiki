@@ -14,11 +14,11 @@ Finished !
  
 ## 1. Ordering parts
 
-Most parts can be bought from Farnell, Mouser, Digikey or other electronics distributors. However, experience shows that often you have to use 2 or 3 suppliers because parts are unobtainable at a specific distributor. First thing you need is a complete BOM. Use the KiCad files for the latest BOM and search for the parts at the distributors. You can use this file for your purpose (but be aware that it is probably not complete or may not reflect the latest version of the KiCad files. HERE
+Most parts can be bought from Farnell, Mouser, Digikey or other electronics distributors. However, experience shows that often you have to use 2 or 3 suppliers because parts are unobtainable at a specific distributor. First thing you need is a complete BOM. Use the KiCad files for the latest BOM and search for the parts at the distributors. You can use this file for your purpose (but be aware that it is probably not complete or may not reflect the latest version of the KiCad files). HERE
 
 ## 2. Ordering PCBs & stencil & solder paste
 
-
+First, you have to export the Gerber files from KiCad. If you like to order the PCBs from PCBWAY, they have a plugin for KiCad that automatically exports the necessary files into one zip-file. But other PCB makers also have plugins. This file is then uploaded to the PCB maker company order page. I used 
   
 
 
