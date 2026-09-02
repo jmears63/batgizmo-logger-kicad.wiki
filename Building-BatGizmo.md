@@ -49,9 +49,16 @@ Placing the parts onto the PCB can take some time (> 2 hours), so it is convenie
 
 4. Building the stencil frame
 
-Use the parts that come with the packaging of the PCBs and stencil to build a stencil frame. This holds the PCB in-place and allows you to fix the stencil above the PCB, so you can apply solder paste. Be very precise in placing the stencil, because many parts have very small pin distances.
+Use the parts that come with the packaging of the PCBs and stencil to build a stencil frame. Ideally you have some spare parts of PCB material with the same strength at hand. 
+
+![Stencil frame prep](https://github.com/user-attachments/assets/167a4d2d-2739-4987-ab6a-39a5cc1c994a)
+
+The stencil frame holds the PCB in-place and allows you to fix the stencil above the PCB, so you can apply solder paste. Be very precise in placing the stencil, because many parts have very small pin distances.
 
 ![Stencil frame](https://github.com/user-attachments/assets/8ce3d78a-c0a3-4961-8377-3b98f1748119)
+
+![Stencil frame aligned](https://github.com/user-attachments/assets/4028b39f-211b-40e4-aff3-c7d68e7b4c07)
+
 
 
 
