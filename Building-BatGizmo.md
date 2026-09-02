@@ -18,7 +18,7 @@ Most parts can be bought from Farnell, Mouser, Digikey or other electronics dist
 
 ## 2. Ordering PCBs & stencil & solder paste
 
-First, you have to export the Gerber files from KiCad. If you like to order the PCBs from PCBWAY, they have a plugin for KiCad that automatically exports the necessary files into one zip-file. But other PCB makers also have plugins. 
+First, you have to export the Gerber files from KiCad. If you like to order the PCBs from PCBWAY, they have a plugin for KiCad that automatically exports the necessary files into one zip-file. But other PCB makers may also have plugins. 
 
 This file is then uploaded to the PCB maker company order page. Use these settings in the order form (most are already ticked):
 
@@ -30,11 +30,13 @@ This file is then uploaded to the PCB maker company order page. Use these settin
 
 Important: if you would like to use a stencil and heating plate to solder (instead of hand soldering every part), add a stencil to your order:
 
-* **Non-framework** Stencil --> this is the most important information ! 
+* **Non-framework** Stencil --> this is the most important information and has to be actively ticked! 
 * 190x290mm SMD-Stencil
 
   
+## 3. Identifying part locations on the PCB and sorting parts for quick access during assembly process
 
+Take some time to really understand where the parts have to be placed on the PCB. Also take care to write down and document the printed part names, so you can still identify them once you take them from the original bag. Eg. the XC8101 had UFC3C written on it . . .
 
-
+ 
  
