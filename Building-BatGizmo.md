@@ -12,6 +12,7 @@ The build is for experienced builders, it is not recommended as your first solde
 1. Placing parts
 1. Baking PCB with parts on heating plate
 1. Checking soldering and repairing excess solder between pins
+1. Testing & flashing firmware
 
 Finished !
  
@@ -116,6 +117,11 @@ You will have short circuits around the STM32 processor pins. We clean them up l
 
 ![Desoldering braid](https://github.com/user-attachments/assets/3d3ca96b-53d7-4ca2-b76d-8d7be3acea28)
   
+## 9. Testing and flashing firmware
+
+Most laptops/PCs have USB sockets with a security circuit preventing short circuits. So, if you are brave, you can use your laptop to do a first test of your assembled BatGizmo. Much better would be a current-limited power supply. 
+
+Use a micro-USB cable that is capable of data transmitting, not only for power supply. Plug in the cable into the BatGizmo. Press and hold the DFU button on the BatGizmo and plug the other end of the cable into the laptop. When you hear a ping, the STM32 has been found by your computer. 
 
 
 
