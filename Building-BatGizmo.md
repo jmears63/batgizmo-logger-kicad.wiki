@@ -42,6 +42,8 @@ I printed out the copper layer from KiCad and wrote down all the part names on i
 
 ![Part placement](https://github.com/user-attachments/assets/1b53dfa6-466f-43b0-a6c4-692de62471ce)
 
+Placing the parts onto the PCB can take some time (> 2 hours), so it is convenient to have all parts unpacked and sorted before you place them, so that the solder paste does not dry out too much.
 
+[Parts sorted](https://github.com/user-attachments/assets/3ed96555-2e07-4d88-a9c6-6d1b387fee15)
  
  
