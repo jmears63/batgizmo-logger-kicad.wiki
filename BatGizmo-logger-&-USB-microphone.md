@@ -6,5 +6,5 @@ The BatGizmo hardware is a high quality two-in-one solution for detecting and re
 
 In this WIKI, we will show:
 
-* how to build the BatGizmo hardware
+* how to build the BatGizmo hardware [HERE](https://github.com/jmears63/batgizmo-logger-kicad/wiki/Building-BatGizmo)
 * ...
