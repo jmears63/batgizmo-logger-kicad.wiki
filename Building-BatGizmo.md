@@ -123,7 +123,7 @@ You will have short circuits around the STM32 processor pins. We clean them up l
 
 * apply some flux (not excessive) to all the pins
 * use de-soldering braid and place it onto the pins
-* use a solder iron to heat up the de-soldering braid on the pins
+* use a solder iron to heat up the de-soldering braid on the pins (only a few seconds, then let everything cool down again, the STM32 is heat-sensitive)
 * by heating up, the excess solder between the pins automagically gets soaked into the braid 
 * check carefully for still existing short circuits under the stereo microscope
 * also check the tiny ICs, they often also have excess solder
