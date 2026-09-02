@@ -11,6 +11,7 @@ The build is for experienced builders, it is not recommended as your first solde
 1. Placing PCB into stencil frame and application of solder paste
 1. Placing parts
 1. Baking PCB with parts on heating plate
+1. Checking soldering and repairing excess solder between pins
 
 Finished !
  
@@ -67,7 +68,7 @@ I use leaded solder paste (solder paste no clean 63SN/37PB, Digikey SMD291AXT4 -
 
 You can achieve good results if you do not use too much solder paste and align the stencil very precisely. Here is a video of the process of solder paste application for a Pipistrelle bat detector by Phil Atkin. ![HERE](https://www.youtube.com/watch?v=7DYDI1n0Zgc) The detector is completely different, but the process is very much the same. (Never use the heating plate shown in the video, its dangerous. I will give a much better and safer suggestion below).
 
-6. Placing parts
+## 6. Placing parts
 
 Before placing parts, there are two places on the PCB where you should check and correct the applied solder paste with a very fine needle. Use a stereo microscope or at least a magnifying glass to check and correct. 
 
@@ -77,11 +78,9 @@ B **USB socket** : do the same here
 
 You do not need to care about excess solder paste along the pins of the STM32 processor. We will deal with that later after baking the PCB.
 
- 
+Take your time and be patient while placing parts. Use a stereo microscope. 
 
 
-
-Take your time and be patient. Do not
 
 
  
