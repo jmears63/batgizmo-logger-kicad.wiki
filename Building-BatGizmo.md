@@ -72,6 +72,10 @@ You can achieve good results if you do not use too much solder paste and align t
 
 Before placing parts, there are two places on the PCB where you should check and correct the applied solder paste with a very fine needle. Use a stereo microscope or at least a magnifying glass to check and correct. 
 
+If you want the full functionality, do not populate R27 and R26.
+
+if you only want USB mic functionality, you do not need the two switches, the RTC battery holder and maybe also not the SD card holder (if you are satisfied with default settings). In this case you should populate R27 and R26 with 0 Ohm resistors.
+
 A **SD card holder** : scrap off excess solder paste between the pins of the SD card holder
 
 B **USB socket** : do the same here
@@ -79,6 +83,8 @@ B **USB socket** : do the same here
 You do not need to care about excess solder paste along the pins of the STM32 processor. We will deal with that later after baking the PCB.
 
 Take your time and be patient while placing parts. Use a stereo microscope. 
+
+Have a rest. Then check every place on the PCB whether every part has been placed BEFORE baking the PCB.
 
 ## 7. Baking PCB on a heating plate
 
@@ -95,7 +101,9 @@ I use the following sequence:
 * switch off the plate
 * VERY CAREFULLY take off the PCB from the heating plate without any vibrations (the solder is still liquid!) and place it on a heat-resistant surface and let it cool down
 
- 
+## 8. Checking and repairing
+
+After everything has cooled down, it is time to check everything under the stereo microscope. Take your time for this and check  
 
 
 
