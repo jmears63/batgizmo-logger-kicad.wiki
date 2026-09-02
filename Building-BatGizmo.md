@@ -121,7 +121,9 @@ You will have short circuits around the STM32 processor pins. We clean them up l
 
 Most laptops/PCs have USB sockets with a security circuit preventing short circuits. So, if you are brave, you can use your laptop to do a first test of your assembled BatGizmo. Much better would be a current-limited power supply. 
 
-Use a micro-USB cable that is capable of data transmitting, not only for power supply. Plug in the cable into the BatGizmo. Press and hold the DFU button on the BatGizmo and plug the other end of the cable into the laptop. When you hear a ping, the STM32 has been found by your computer. 
+Use a micro-USB cable that is capable of data transmitting, not only for power supply. Plug in the cable into the BatGizmo. Press and hold the DFU button on the BatGizmo and plug the other end of the cable into the laptop. When you hear a ping, the STM32 has been found by your computer. Use the instructions here to flash the firmware [HERE](https://github.com/jmears63/batgizmo-logger-595)
+
+
 
 
 
