@@ -1,3 +1,5 @@
+[BatGizmo built by DD4WH](https://github.com/user-attachments/assets/5c42792b-4ca7-45a9-b06e-055024af2cfe)
+
 This page is intended to show how you can build your own BatGizmo Ultrasound Logger / Ultrasound USB microphone.
 
 The build is for experienced builders, it is not recommended as your first soldering  electronics project. 
