@@ -105,6 +105,8 @@ You do not need to care about excess solder paste along the pins of the STM32 pr
 
 If you want the full functionality, **do not populate R27 and R26**.
 
+The ICs, tantalum caps, LEDs and the diode have to be placed in the correct direction. Please not that the mark indicates the positive side for tantalum caps. For diodes, the mark indicates the negative side. Also note that the STM32 processor has two indications ;-). Be sure to place it the right way.
+
 Take your time and be patient while placing parts. Use a stereo microscope. 
 
 Have a rest. Then check every place on the PCB whether every part has been placed BEFORE baking the PCB.
