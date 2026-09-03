@@ -66,7 +66,7 @@ Placing the parts onto the PCB can take some time (> 2 hours), so it is convenie
 
 ## 4. Building the stencil frame
 
-Use the parts that come with the packaging of the PCBs and stencil to build a stencil frame. Ideally you have some spare parts of PCB material with the same strength at hand. 
+Use the parts that come with the packaging of the PCBs and stencil to build a stencil frame. Ideally you have some spare parts of PCB material with the same strength at hand. The UHU glue was used to fix the PCB parts to the base of the frame.
 
 ![Stencil frame prep](https://github.com/user-attachments/assets/167a4d2d-2739-4987-ab6a-39a5cc1c994a)
 
@@ -114,6 +114,8 @@ I use the following sequence:
 * as soon as it reaches 235 degrees Celsius, wait 90 seconds
 * switch off the plate
 * VERY CAREFULLY take off the PCB from the heating plate without any vibrations (the solder is still liquid!) and place it on a heat-resistant surface and let it cool down
+
+I take the PCB off the plate rather than letting everything cool down on the plate, because I am afraid that the long exposure to heat could kill the mic. The [datasheet](https://www.infineon.com/dgdl/Infineon-IM73A135-DataSheet-v01_00-EN.pdf?fileId=8ac78c8c7f2a768a017fadec36b84500) gives a rampdown rate of 6degrees per second. Not sure whether you can achieve this by letting everything cool down on-plate.
 
 ## 8. Checking and repairing
 
