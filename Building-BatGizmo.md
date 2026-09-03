@@ -124,7 +124,7 @@ I use the following sequence:
 * switch off the plate
 * VERY CAREFULLY take off the PCB from the heating plate without any vibrations (the solder is still liquid!) and place it on a heat-resistant surface and let it cool down
 
-I take the PCB off the plate rather than letting everything cool down on the plate, because I am afraid that the long exposure to heat could kill the mic. The [datasheet](https://www.infineon.com/dgdl/Infineon-IM73A135-DataSheet-v01_00-EN.pdf?fileId=8ac78c8c7f2a768a017fadec36b84500) gives a max 150 sec of exposure above 183 degrees C. Not sure whether you can achieve this by letting everything cool down on-plate.
+I take the PCB off the plate rather than letting everything cool down on the plate, because I am afraid that the long exposure to heat could kill the mic. The [datasheet](https://www.infineon.com/dgdl/Infineon-IM73A135-DataSheet-v01_00-EN.pdf?fileId=8ac78c8c7f2a768a017fadec36b84500) gives a max 150 sec of exposure above 183 degrees C. Not sure whether you can achieve this by letting everything cool down on-plate. But you can surely test and improve on this, take care of the maximum temperatures and the maximum duration of heat exposure. I think the MEMS mic is the most heat sensitive part in the BatGizmo, so if you take care to fulfil the requirements in the mics´ data sheet, you should be quite safe.
 
 ## 8. Checking and repairing
 
@@ -137,7 +137,9 @@ You will have short circuits around the STM32 processor pins. We clean them up l
 * use a solder iron to heat up the de-soldering braid on the pins (only a few seconds, then let everything cool down again, the STM32 is heat-sensitive)
 * by heating up, the excess solder between the pins automagically gets soaked into the braid 
 * check carefully for still existing short circuits under the stereo microscope
-* also check the tiny ICs, they often also have excess solder
+* also check the tiny ICs (especially the MCP 6S91E and the OPA 2376), they often also have excess solder
+* check the SD card pins (important that these connections are soldered in really good quality, because the SD write current is quite high)
+* check the USB socket pins (only the four central pins, all others are connected to GND)
 
 ![Desoldering braid](https://github.com/user-attachments/assets/3d3ca96b-53d7-4ca2-b76d-8d7be3acea28)
   
