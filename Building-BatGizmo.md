@@ -122,7 +122,9 @@ I use the following sequence:
 * switch on the heating plate and watch it heat up
 * as soon as it reaches 235 degrees Celsius, wait 90 seconds
 * switch off the plate
-* VERY CAREFULLY take off the PCB from the heating plate without any vibrations (the solder is still liquid!) and place it on a heat-resistant surface and let it cool down
+* CAREFULLY take off the PCB from the heating plate without any vibrations (the solder is still liquid!) and place it on a heat-resistant surface and let it cool down. You can gently push the PCB to the edge of the plate and then use a forceps to carefully take it off the plate.
+
+![carefully taking off PCB](https://github.com/user-attachments/assets/fb420e7b-6c0a-48a5-b54e-ab650b67ba5f)
 
 I take the PCB off the plate rather than letting everything cool down on the plate, because I am afraid that the long exposure to heat could kill the mic. The [datasheet](https://www.infineon.com/dgdl/Infineon-IM73A135-DataSheet-v01_00-EN.pdf?fileId=8ac78c8c7f2a768a017fadec36b84500) gives a max 150 sec of exposure above 183 degrees C. Not sure whether you can achieve this by letting everything cool down on-plate. But you can surely test and improve on this, take care of the maximum temperatures and the maximum duration of heat exposure. I think the MEMS mic is the most heat sensitive part in the BatGizmo, so if you take care to fulfil the requirements in the mics´ data sheet, you should be quite safe.
 
