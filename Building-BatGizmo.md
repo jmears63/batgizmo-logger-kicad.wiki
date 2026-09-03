@@ -15,7 +15,7 @@ You can build BatGizmo by hand-soldering (and/or with a hot air gun) or you can 
 * no-clean flux, eg. RF800
 * most important: stereo microscope or USB microscope or at least magnifying glasses
 
-**The building process consists of several steps which I will try to explain below:**
+## The building process consists of several steps which I will try to explain below:
 
 1. Ordering parts
 1. Ordering PCBs & stencil & solder paste
