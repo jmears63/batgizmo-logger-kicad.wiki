@@ -97,15 +97,13 @@ You can achieve good results if you do not use too much solder paste and align t
 
 Before placing parts, there are two places on the PCB where you should check and correct the applied solder paste with a very fine needle. Use a stereo microscope or at least a magnifying glass to check and correct. 
 
-If you want the full functionality, do not populate R27 and R26.
-
-if you only want USB mic functionality, you do not need the two switches, the RTC battery holder and maybe also not the SD card holder (if you are satisfied with default settings). In this case you should populate R27 and R26 with 0 Ohm resistors.
-
 A **SD card holder** : scrap off excess solder paste between the pins of the SD card holder
 
 B **USB socket** : do the same here
 
 You do not need to care about excess solder paste along the pins of the STM32 processor. We will deal with that later after baking the PCB.
+
+If you want the full functionality, **do not populate R27 and R26**.
 
 Take your time and be patient while placing parts. Use a stereo microscope. 
 
