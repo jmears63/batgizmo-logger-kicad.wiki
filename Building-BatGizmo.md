@@ -32,8 +32,8 @@ You can build BatGizmo by hand-soldering (and/or with a hot air gun) or you can 
 * Check the BOM & ordering parts & PCBs - **10 hours** (this is the most time consuming step !)
 * Identifying parts, producing the cheat sheet with the component placement and abbreviations on the components - **3 hours**
 * waiting for the mail packages from the US and the PCBs from China - up to two weeks . . .
-* building stencil frame - **2 hours**
-* application of solder paste - **10 min**
+* building stencil frame - **1 hour**
+* application of solder paste - **less than 10 min**
 * placing parts and checking every single part twice - **90 min up to 3 hours depending on your experience**
 * baking PCB on the heat plate - **6-8 min**
 * checking soldering and repairing excess solder - **20 min up to 1 hour**
