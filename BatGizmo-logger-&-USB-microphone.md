@@ -4,7 +4,8 @@ The BatGizmo hardware is a high quality two-in-one solution for detecting and re
 
 2.) An **active ultrasound detecting microphone** that can be connected by USB to a smartphone/tablet/notebook
 
-In this WIKI, we will show:
+These WIKI pages are intended as a place for additional documentation to be contributed by myself and others. Please ask me if you would like to contribute - I will set up access for you.
 
-* how to build the BatGizmo hardware [HERE](https://github.com/jmears63/batgizmo-logger-kicad/wiki/Building-BatGizmo)
-* ...
+Pages:
+
+* One method of building the BatGizmo hardware [HERE](https://github.com/jmears63/batgizmo-logger-kicad/wiki/Building-BatGizmo), contributed by [DD4WH](https://github.com/DD4WH)
