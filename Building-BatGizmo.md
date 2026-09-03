@@ -29,7 +29,7 @@ You can build BatGizmo by hand-soldering (and/or with a hot air gun) or you can 
 
 ## How long does the building take?
 
-* Check the BOM & ordering parts & PCBs - **10 hours** (this is the most time consuming step !)
+* Checking the BOM & ordering parts & PCBs - **10 hours** (this is the most time consuming step !)
 * Identifying parts, producing the cheat sheet with the component placement and abbreviations on the components - **3 hours**
 * waiting for the mail packages from the US and the PCBs from China - up to two weeks . . .
 * building stencil frame - **1 hour**
