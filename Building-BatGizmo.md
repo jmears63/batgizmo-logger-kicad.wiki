@@ -91,7 +91,7 @@ The stencil frame holds the PCB in-place and allows you to fix the stencil above
 
 I use leaded solder paste (solder paste no clean 63SN/37PB, Digikey SMD291AXT4 - ND), because it is easier to handle (lower temperature) and easier to repair with a soldering iron. 
 
-You can achieve good results if you do not use too much solder paste and align the stencil very precisely. Here is a video of the process of solder paste application for a Pipistrelle bat detector by Phil Atkin. [HERE](https://www.youtube.com/watch?v=7DYDI1n0Zgc) The detector is completely different, but the process is very much the same. (Never use the heating plate shown in the video, its dangerous. I will give a much better and safer suggestion below).
+You can achieve good results if you do not use too much solder paste and align the stencil very precisely. Here is a video of the process of solder paste application for a Pipistrelle bat detector by Phil Atkin. [HERE](https://www.youtube.com/watch?v=7DYDI1n0Zgc) The detector is completely different, but the process is very much the same. (Never use the heating plate shown in the video, its very dangerous electrically and also gets too hot. I will give a much better and safer suggestion below).
 
 ## 6. Placing parts
 
