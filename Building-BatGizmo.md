@@ -115,7 +115,7 @@ I use the following sequence:
 * switch off the plate
 * VERY CAREFULLY take off the PCB from the heating plate without any vibrations (the solder is still liquid!) and place it on a heat-resistant surface and let it cool down
 
-I take the PCB off the plate rather than letting everything cool down on the plate, because I am afraid that the long exposure to heat could kill the mic. The [datasheet](https://www.infineon.com/dgdl/Infineon-IM73A135-DataSheet-v01_00-EN.pdf?fileId=8ac78c8c7f2a768a017fadec36b84500) gives a rampdown rate of 6degrees per second. Not sure whether you can achieve this by letting everything cool down on-plate.
+I take the PCB off the plate rather than letting everything cool down on the plate, because I am afraid that the long exposure to heat could kill the mic. The [datasheet](https://www.infineon.com/dgdl/Infineon-IM73A135-DataSheet-v01_00-EN.pdf?fileId=8ac78c8c7f2a768a017fadec36b84500) gives a max 150 sec of exposure above 183 degrees C. Not sure whether you can achieve this by letting everything cool down on-plate.
 
 ## 8. Checking and repairing
 
