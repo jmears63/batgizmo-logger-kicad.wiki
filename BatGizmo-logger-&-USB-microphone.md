@@ -8,4 +8,4 @@ These WIKI pages are intended as a place for additional documentation to be cont
 
 Pages:
 
-* One method of building the BatGizmo hardware [HERE](https://github.com/jmears63/batgizmo-logger-kicad/wiki/Building-BatGizmo), kindly contributed by [DD4WH](https://github.com/DD4WH)
+* [A method of building the BatGizmo hardware](https://github.com/jmears63/batgizmo-logger-kicad/wiki/Building-BatGizmo), kindly contributed by [DD4WH](https://github.com/DD4WH)
