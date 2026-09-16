@@ -23,7 +23,7 @@ The BatGizmo can be fixed temporarily on the hat by using self-adhesible velcro 
 
 
 ![Small bag to carry BatGizmo USB mic along in the field](https://github.com/user-attachments/assets/aff754cc-3ea0-445a-a818-8bf89f75ce8d)
-This small bag I had lying around protects the BatGizmo USB mic in your bag/backpack.
+This small bag I had lying around protects the BatGizmo USB mic in my bag/backpack.
 
 
 
