@@ -14,12 +14,16 @@ The github contains a folder with stl-files for 3D printing the horn that fits t
 
 ## USB Ultrasound Microphone
 
-[BatGizmo mic fixed on hat - idea by Phil Atkins](https://github.com/user-attachments/assets/d2b22b23-0901-46aa-8643-eed5d349a8a0)
+![BatGizmo mic fixed on hat - idea by Phil Atkins](https://github.com/user-attachments/assets/d2b22b23-0901-46aa-8643-eed5d349a8a0)
+A very nice idea by Phil Atkin to fix the USB mic on your hat. This eliminates many ultrasound noise signals (sneezing, walking etc.) and frees up your hands while handling the BatGizmo App on your smartphone.
 
-[How to fix BatGizmo mic on hat](https://github.com/user-attachments/assets/28c7e1bd-d7e8-4b63-ba48-86939c6f0976)
 
-<img width="2964" height="2875" alt="20260916_092418" src="https://github.com/user-attachments/assets/aff754cc-3ea0-445a-a818-8bf89f75ce8d" />
+![How to fix BatGizmo mic on hat](https://github.com/user-attachments/assets/28c7e1bd-d7e8-4b63-ba48-86939c6f0976)
+The BatGizmo can be fixed temporarily on the hat by using self-adhesible velcro tape. 
 
+
+![Small bag to carry BatGizmo USB mic along in the field](https://github.com/user-attachments/assets/aff754cc-3ea0-445a-a818-8bf89f75ce8d)
+This small bag I had lying around protects the BatGizmo USB mic in your bag/backpack.
 
 
 
